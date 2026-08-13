@@ -1,0 +1,13 @@
+{
+  "name": "alt-text-inspector",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "alt-text-inspector": "src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.mjs"
+  },
+  "license": "MIT"
+}

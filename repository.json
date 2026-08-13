@@ -1,0 +1,12 @@
+{
+  "repository": "alt-text-inspector",
+  "title": "Alt Text Inspector",
+  "description": "Офлайн-проверка HTML-изображений и ссылок на отсутствующие alt-атрибуты и доступные подписи.",
+  "topics": [
+    "accessibility",
+    "html",
+    "nodejs",
+    "cli",
+    "a11y"
+  ]
+}
